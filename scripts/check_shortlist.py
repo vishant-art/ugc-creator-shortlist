@@ -155,6 +155,9 @@ def main():
             print("Missing columns: " + ", ".join(missing))
             return 1
         rows = list(reader)
+    if not rows:
+        print("No creators in the file: add one row per creator under the header.")
+        return 1
 
     seen = {}
     passed, failed = [], []

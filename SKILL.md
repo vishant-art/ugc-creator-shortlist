@@ -13,7 +13,7 @@ This skill builds the checks into the search from the start, so nothing has to b
 
 - A brand needs creators for talking-head, review, voiceover or "honest review" ads.
 - Someone hands you a list of creators and asks if they are any good.
-- Planning a creator batch for a launch (pair with the `d2c-launch-plan` skill).
+- Planning a creator batch for a launch (pair with the [`d2c-launch-plan`](https://github.com/vishant-art/d2c-launch-plan) skill).
 
 Do not use it for celebrity or large-influencer deals. Those need a different process (agents, rate cards, contracts).
 
@@ -42,7 +42,7 @@ Open the three most recent reels. Count a creator as "speaks" only if you see at
 
 Record which one you saw, and link the three reels.
 
-Why: UGC ads need someone who can talk about the product. Creators who post music, trending audio, aesthetic shots or silent "standing" reels cannot be briefed for that. In practice about half of the creators who look right in a niche fail this check. Checking the latest three, beyond the pinned posts, tells you what they make now.
+Why: UGC ads need someone who can talk about the product. Creators who post music, trending audio, aesthetic shots or silent "standing" reels cannot be briefed for that. Expect a big drop here: in past searches, about half of the creators who looked right in a niche failed this check. Checking the latest three, beyond the pinned posts, tells you what they make now.
 
 These checks are visual. Before anyone is briefed, a person should listen to 20 seconds of one reel to confirm voice, language and clarity.
 
